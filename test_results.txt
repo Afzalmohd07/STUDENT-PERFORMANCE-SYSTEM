@@ -1,0 +1,79 @@
+test_25_marks_0_and_100 (test_capstone.TestBoundary.test_25_marks_0_and_100)
+Marks boundary :: 0 and 100 :: Both accepted ... ok
+test_26_marks_101_minus1 (test_capstone.TestBoundary.test_26_marks_101_minus1)
+Marks boundary :: -1 and 101 :: Both rejected ... ok
+test_27_grade_boundaries (test_capstone.TestBoundary.test_27_grade_boundaries)
+Grade boundaries :: percentages 90, 80, 70, 60, 40 and just below :: A+, A, B, C, D / A, B, C, D, F ... ok
+test_28_max_name_length (test_capstone.TestBoundary.test_28_max_name_length)
+Name length boundary :: 40 and 41 letters :: 40 accepted, 41 rejected ... ok
+test_29_roll_limits (test_capstone.TestBoundary.test_29_roll_limits)
+Roll boundary :: 1 and 999999 accepted, 1000000 rejected :: As stated ... ok
+test_30_perfect_and_zero_totals (test_capstone.TestBoundary.test_30_perfect_and_zero_totals)
+Total boundary :: all 100 and all 0 :: 300 / 100.0 / A+ and 0 / 0.0 / F ... ok
+test_31_missing_file (test_capstone.TestFiles.test_31_missing_file)
+Missing CSV :: load from a path that does not exist :: Empty list, no crash ... ok
+test_32_bad_header (test_capstone.TestFiles.test_32_bad_header)
+Corrupted header :: CSV with wrong columns :: ValueError, no crash ... ok
+test_33_damaged_and_duplicate_rows (test_capstone.TestFiles.test_33_damaged_and_duplicate_rows)
+Damaged rows :: bad marks row, duplicate roll row, one good row :: Only the good row loads ... Warning: 2 damaged or duplicate row(s) in '/tmp/tmpcrplabqf/students.csv' were skipped.
+ok
+test_34_empty_analysis (test_capstone.TestFiles.test_34_empty_analysis)
+Empty data :: no students :: Empty DataFrame and no charts, no crash ... No data available!
+ok
+test_35_charts_created (test_capstone.TestFiles.test_35_charts_created)
+Chart generation :: sample students.csv :: Three PNG files created ... ok
+test_36_sample_file (test_capstone.TestFiles.test_36_sample_file)
+Sample records :: load students.csv :: 10 valid records ... ok
+test_11_duplicate_roll (test_capstone.TestInvalid.test_11_duplicate_roll)
+Duplicate roll :: add roll 1 twice :: Second add rejected ... ok
+test_12_marks_above_100 (test_capstone.TestInvalid.test_12_marks_above_100)
+Marks too high :: Python 101 :: Rejected ... ok
+test_13_negative_marks (test_capstone.TestInvalid.test_13_negative_marks)
+Negative marks :: Maths -5 :: Rejected ... ok
+test_14_text_marks (test_capstone.TestInvalid.test_14_text_marks)
+Non-numeric marks :: English 'abc' :: Rejected, no crash ... ok
+test_15_decimal_marks (test_capstone.TestInvalid.test_15_decimal_marks)
+Decimal marks :: Python '85.5' :: Rejected (whole numbers only) ... ok
+test_16_empty_marks (test_capstone.TestInvalid.test_16_empty_marks)
+Empty marks :: Maths '' :: Rejected ... ok
+test_17_empty_name (test_capstone.TestInvalid.test_17_empty_name)
+Empty name :: '   ' :: Rejected ... ok
+test_18_name_with_digits (test_capstone.TestInvalid.test_18_name_with_digits)
+Name with digits :: 'Asha123' :: Rejected ... ok
+test_19_roll_text (test_capstone.TestInvalid.test_19_roll_text)
+Roll not a number :: 'ABC' :: Rejected ... ok
+test_20_roll_zero_negative (test_capstone.TestInvalid.test_20_roll_zero_negative)
+Roll zero / negative :: 0 and -4 :: Both rejected ... ok
+test_21_unknown_roll (test_capstone.TestInvalid.test_21_unknown_roll)
+Unknown roll :: update, delete and search roll 99 :: 'not found' for each ... ok
+test_22_empty_search (test_capstone.TestInvalid.test_22_empty_search)
+Empty search :: '  ' :: ValueError, no crash ... ok
+test_23_atomic_update (test_capstone.TestInvalid.test_23_atomic_update)
+Atomic update :: valid name + invalid marks 150 :: Name stays unchanged ... ok
+test_24_failed_add_not_stored (test_capstone.TestInvalid.test_24_failed_add_not_stored)
+Failed add :: invalid marks :: Nothing added to the list ... ok
+test_01_add_valid (test_capstone.TestValid.test_01_add_valid)
+Add student (valid) :: roll 1, name, marks 90/80/70 :: Record stored ... ok
+test_02_name_cleaned (test_capstone.TestValid.test_02_name_cleaned)
+Name cleaning :: '  asha    rao ' :: Stored as 'asha rao' (spaces fixed) ... ok
+test_03_grade_example (test_capstone.TestValid.test_03_grade_example)
+Grade example :: marks 90, 80, 70 :: Total 240, 80.0%, grade A ... ok
+test_04_save_and_load (test_capstone.TestValid.test_04_save_and_load)
+CSV round trip :: save two students, reload :: Same two students returned ... ok
+test_05_search_roll_and_name (test_capstone.TestValid.test_05_search_roll_and_name)
+Search :: roll '1' and name 'rao' :: Student found both ways ... ok
+test_06_update (test_capstone.TestValid.test_06_update)
+Update student :: new name and Python marks 100 :: Both changed ... ok
+test_07_delete (test_capstone.TestValid.test_07_delete)
+Delete student :: existing roll 1 :: Record removed ... ok
+test_08_ranking_order (test_capstone.TestValid.test_08_ranking_order)
+Ranking :: totals 240, 270, 150 :: Order Top, Mid, Low with ranks 1, 2, 3 ... ok
+test_09_shared_rank (test_capstone.TestValid.test_09_shared_rank)
+Tie ranking :: two students with equal totals :: Both get rank 1, next gets rank 3 ... ok
+test_10_subject_average (test_capstone.TestValid.test_10_subject_average)
+Subject average :: Python marks 100 and 50 :: Average 75.0 ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.508s
+
+OK

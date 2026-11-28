@@ -1,0 +1,6 @@
+# Python and editor files
+__pycache__/
+*.pyc
+*.tmp
+.vscode/
+.venv/

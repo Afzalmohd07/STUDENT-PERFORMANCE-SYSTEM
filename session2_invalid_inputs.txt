@@ -1,0 +1,148 @@
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: abc
+Invalid Choice! Please enter a number from 1 to 9.
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 1
+Enter Roll Number: abc
+Error: Roll number must be a positive whole number.
+Enter Roll Number: -3
+Error: Roll number must be a positive whole number.
+Enter Roll Number: 101
+Roll Number Already Exists!
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 1
+Enter Roll Number: 112
+Enter Student Name: 
+Error: Name cannot be empty.
+Enter Student Name: Asha123
+Error: Name may contain only letters, spaces, . ' and -.
+Enter Student Name: Asha Rao
+Python Marks: abc
+Error: Python marks must be a whole number between 0 and 100.
+Python Marks: 101
+Error: Python marks must be between 0 and 100 (got 101).
+Python Marks: -5
+Error: Python marks must be between 0 and 100 (got -5).
+Python Marks: 85.5
+Error: Python marks must be a whole number between 0 and 100.
+Python Marks: 100
+Maths Marks: 0
+English Marks: 
+Error: English marks must be a whole number between 0 and 100.
+English Marks: 100
+Student Added Successfully!
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 4
+Enter Roll Number: 999
+Student Not Found!
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 5
+Enter Roll Number: xyz
+Error: Roll number must be a positive whole number.
+Enter Roll Number: 999
+Student Not Found!
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 3
+Enter Roll Number or Name:    
+Error: Search text cannot be empty.
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 3
+Enter Roll Number or Name: zzzz
+Student Not Found!
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 3
+Enter Roll Number or Name: 999
+Roll number 999 not found.
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 9
+Thank You! All changes are saved in students.csv

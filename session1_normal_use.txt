@@ -1,0 +1,136 @@
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 2
+Roll   Name                     Python  Maths English
+-----------------------------------------------------
+101    Aarav Sharma                 92     88      95
+102    Diya Verma                   85     90      78
+103    Rohan Mehta                  70     65      72
+104    Isha Kapoor                  96     94      90
+105    Kabir Singh                  55     48      60
+106    Meera Nair                   78     82      88
+107    Arjun Reddy                  35     40      30
+108    Sana Khan                    88     76      84
+109    Vivaan Gupta                 62     58      66
+110    Tanya Joshi                  85     90      78
+
+Total students: 10
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 1
+Enter Roll Number: 111
+Enter Student Name: Neha Iyer
+Python Marks: 75
+Maths Marks: 80
+English Marks: 85
+Student Added Successfully!
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 3
+Enter Roll Number or Name: neha
+Student Found:
+Roll   Name                     Python  Maths English
+-----------------------------------------------------
+111    Neha Iyer                    75     80      85
+
+Total students: 1
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 4
+Enter Roll Number: 111
+Editing Neha Iyer (press Enter to keep a value)
+New name [Neha Iyer]: 
+New Python marks [75]: 90
+New Maths marks [80]: 
+New English marks [85]: 
+Record Updated Successfully!
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 6
+
+----- STUDENT RANKING -----
+Rank  Roll   Name                        Total   Percent  Grade
+1     104    Isha Kapoor               280/300    93.33%     A+
+2     101    Aarav Sharma              275/300    91.67%     A+
+3     111    Neha Iyer                 255/300    85.00%      A
+4     102    Diya Verma                253/300    84.33%      A
+4     110    Tanya Joshi               253/300    84.33%      A
+6     106    Meera Nair                248/300    82.67%      A
+6     108    Sana Khan                 248/300    82.67%      A
+8     103    Rohan Mehta               207/300    69.00%      C
+9     109    Vivaan Gupta              186/300    62.00%      C
+10    105    Kabir Singh               163/300    54.33%      D
+11    107    Arjun Reddy               105/300    35.00%      F
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 5
+Enter Roll Number: 111
+Delete Neha Iyer? (y/n): y
+Student Deleted!
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 9
+Thank You! All changes are saved in students.csv

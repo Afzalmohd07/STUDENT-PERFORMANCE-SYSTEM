@@ -1,0 +1,86 @@
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 6
+
+----- STUDENT RANKING -----
+Rank  Roll   Name                        Total   Percent  Grade
+1     104    Isha Kapoor               280/300    93.33%     A+
+2     101    Aarav Sharma              275/300    91.67%     A+
+3     102    Diya Verma                253/300    84.33%      A
+3     110    Tanya Joshi               253/300    84.33%      A
+5     106    Meera Nair                248/300    82.67%      A
+5     108    Sana Khan                 248/300    82.67%      A
+7     103    Rohan Mehta               207/300    69.00%      C
+8     109    Vivaan Gupta              186/300    62.00%      C
+9     105    Kabir Singh               163/300    54.33%      D
+10    107    Arjun Reddy               105/300    35.00%      F
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 7
+
+Subject Statistics:
+         average  highest  lowest
+python      74.6       96      35
+maths       73.1       94      40
+english     74.1       95      30
+
+Grade distribution:
+grade
+A+    2
+A     4
+B     0
+C     2
+D     1
+F     1
+
+Insights:
+ * Class size: 10 students; class average percentage: 73.93%.
+ * Top performer(s): Isha Kapoor with 280/300.
+ * Strongest subject: Python (average 74.6); weakest: Maths (average 73.1).
+ * 1 student(s) are below 40% and need support: Arjun Reddy.
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 8
+Chart saved: charts/1_performance_chart.png
+Chart saved: charts/2_subject_averages.png
+Chart saved: charts/3_grade_distribution.png
+
+===== STUDENT PERFORMANCE SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Results and Rankings
+7. Subject Average
+8. Performance Chart
+9. Exit
+Enter Your Choice: 9
+Thank You! All changes are saved in students.csv
